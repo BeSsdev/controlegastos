@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Controle de Gastos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Controle de Gastos</h1>
+
+    <input type="text" id="descricao" placeholder="Descrição" />
+    <input type="number" id="valor" placeholder="Valor" />
+    <button onclick="adicionarGasto()">Adicionar</button>
+
+    <ul id="lista"></ul>
+
+    <h2>Total: R$ <span id="total">0</span></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
